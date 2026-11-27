@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tickets>
+  <ticket>
+    <customer_id>CUST-1000</customer_id>
+    <customer_email>customer0@example.com</customer_email>
+    <customer_name>Customer 0</customer_name>
+    <subject>I cannot log in to my account #1</subject>
+    <description>I can't access my account since the password reset email never arrived. Please help.</description>
+    <tags><tag>login</tag></tags>
+    <metadata><source>web_form</source><browser>Chrome</browser><device_type>desktop</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1001</customer_id>
+    <customer_email>customer1@example.com</customer_email>
+    <customer_name>Customer 1</customer_name>
+    <subject>Two-factor code not accepted #2</subject>
+    <description>My 2FA code is rejected every time I try to sign in to the dashboard.</description>
+    <tags><tag>2fa</tag></tags>
+    <metadata><source>email</source><browser>Firefox</browser><device_type>mobile</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1002</customer_id>
+    <customer_email>customer2@example.com</customer_email>
+    <customer_name>Customer 2</customer_name>
+    <subject>App crashes on startup #3</subject>
+    <description>The application crashes with an error right after the splash screen. Critical for our team.</description>
+    <tags><tag>crash</tag></tags>
+    <metadata><source>api</source><browser>Safari</browser><device_type>tablet</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1003</customer_id>
+    <customer_email>customer3@example.com</customer_email>
+    <customer_name>Customer 3</customer_name>
+    <subject>Refund for duplicate charge #4</subject>
+    <description>I was charged twice on my credit card for the March invoice and need a refund.</description>
+    <tags><tag>billing</tag></tags>
+    <metadata><source>chat</source><browser>Edge</browser><device_type>desktop</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1004</customer_id>
+    <customer_email>customer4@example.com</customer_email>
+    <customer_name>Customer 4</customer_name>
+    <subject>Please add dark mode #5</subject>
+    <description>A suggestion: it would be nice to have a dark mode. Minor but my team would love this feature.</description>
+    <tags><tag>feature</tag></tags>
+    <metadata><source>phone</source><browser>Chrome</browser><device_type>mobile</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1005</customer_id>
+    <customer_email>customer5@example.com</customer_email>
+    <customer_name>Customer 5</customer_name>
+    <subject>Export button does nothing #6</subject>
+    <description>Steps to reproduce: 1. open reports 2. click export. Expected a file, actual result is nothing.</description>
+    <tags><tag>bug</tag></tags>
+    <metadata><source>web_form</source><browser>Firefox</browser><device_type>tablet</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1006</customer_id>
+    <customer_email>customer6@example.com</customer_email>
+    <customer_name>Customer 6</customer_name>
+    <subject>Production down since noon #7</subject>
+    <description>Our production environment is down and this is blocking all customers. Security team notified.</description>
+    <tags><tag>outage</tag></tags>
+    <metadata><source>email</source><browser>Safari</browser><device_type>desktop</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1007</customer_id>
+    <customer_email>customer7@example.com</customer_email>
+    <customer_name>Customer 7</customer_name>
+    <subject>Cosmetic misalignment in footer #8</subject>
+    <description>The footer icons are slightly misaligned. Cosmetic only, no rush at all.</description>
+    <tags><tag>ui</tag></tags>
+    <metadata><source>api</source><browser>Edge</browser><device_type>mobile</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1008</customer_id>
+    <customer_email>customer8@example.com</customer_email>
+    <customer_name>Customer 8</customer_name>
+    <subject>Question about my plan #9</subject>
+    <description>I would like to know what the next steps are for upgrading my current subscription plan.</description>
+    <tags><tag>plan</tag></tags>
+    <metadata><source>chat</source><browser>Chrome</browser><device_type>tablet</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1009</customer_id>
+    <customer_email>customer9@example.com</customer_email>
+    <customer_name>Customer 9</customer_name>
+    <subject>Important: report timeout #10</subject>
+    <description>The monthly report fails with a timeout error. Important and needed asap for the board meeting.</description>
+    <tags><tag>report</tag></tags>
+    <metadata><source>phone</source><browser>Firefox</browser><device_type>desktop</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1010</customer_id>
+    <customer_email>customer10@example.com</customer_email>
+    <customer_name>Customer 10</customer_name>
+    <subject>I cannot log in to my account #11</subject>
+    <description>I can't access my account since the password reset email never arrived. Please help.</description>
+    <tags><tag>login</tag></tags>
+    <metadata><source>web_form</source><browser>Safari</browser><device_type>mobile</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1011</customer_id>
+    <customer_email>customer11@example.com</customer_email>
+    <customer_name>Customer 11</customer_name>
+    <subject>Two-factor code not accepted #12</subject>
+    <description>My 2FA code is rejected every time I try to sign in to the dashboard.</description>
+    <tags><tag>2fa</tag></tags>
+    <metadata><source>email</source><browser>Edge</browser><device_type>tablet</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1012</customer_id>
+    <customer_email>customer12@example.com</customer_email>
+    <customer_name>Customer 12</customer_name>
+    <subject>App crashes on startup #13</subject>
+    <description>The application crashes with an error right after the splash screen. Critical for our team.</description>
+    <tags><tag>crash</tag></tags>
+    <metadata><source>api</source><browser>Chrome</browser><device_type>desktop</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1013</customer_id>
+    <customer_email>customer13@example.com</customer_email>
+    <customer_name>Customer 13</customer_name>
+    <subject>Refund for duplicate charge #14</subject>
+    <description>I was charged twice on my credit card for the March invoice and need a refund.</description>
+    <tags><tag>billing</tag></tags>
+    <metadata><source>chat</source><browser>Firefox</browser><device_type>mobile</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1014</customer_id>
+    <customer_email>customer14@example.com</customer_email>
+    <customer_name>Customer 14</customer_name>
+    <subject>Please add dark mode #15</subject>
+    <description>A suggestion: it would be nice to have a dark mode. Minor but my team would love this feature.</description>
+    <tags><tag>feature</tag></tags>
+    <metadata><source>phone</source><browser>Safari</browser><device_type>tablet</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1015</customer_id>
+    <customer_email>customer15@example.com</customer_email>
+    <customer_name>Customer 15</customer_name>
+    <subject>Export button does nothing #16</subject>
+    <description>Steps to reproduce: 1. open reports 2. click export. Expected a file, actual result is nothing.</description>
+    <tags><tag>bug</tag></tags>
+    <metadata><source>web_form</source><browser>Edge</browser><device_type>desktop</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1016</customer_id>
+    <customer_email>customer16@example.com</customer_email>
+    <customer_name>Customer 16</customer_name>
+    <subject>Production down since noon #17</subject>
+    <description>Our production environment is down and this is blocking all customers. Security team notified.</description>
+    <tags><tag>outage</tag></tags>
+    <metadata><source>email</source><browser>Chrome</browser><device_type>mobile</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1017</customer_id>
+    <customer_email>customer17@example.com</customer_email>
+    <customer_name>Customer 17</customer_name>
+    <subject>Cosmetic misalignment in footer #18</subject>
+    <description>The footer icons are slightly misaligned. Cosmetic only, no rush at all.</description>
+    <tags><tag>ui</tag></tags>
+    <metadata><source>api</source><browser>Firefox</browser><device_type>tablet</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1018</customer_id>
+    <customer_email>customer18@example.com</customer_email>
+    <customer_name>Customer 18</customer_name>
+    <subject>Question about my plan #19</subject>
+    <description>I would like to know what the next steps are for upgrading my current subscription plan.</description>
+    <tags><tag>plan</tag></tags>
+    <metadata><source>chat</source><browser>Safari</browser><device_type>desktop</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1019</customer_id>
+    <customer_email>customer19@example.com</customer_email>
+    <customer_name>Customer 19</customer_name>
+    <subject>Important: report timeout #20</subject>
+    <description>The monthly report fails with a timeout error. Important and needed asap for the board meeting.</description>
+    <tags><tag>report</tag></tags>
+    <metadata><source>phone</source><browser>Edge</browser><device_type>mobile</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1020</customer_id>
+    <customer_email>customer20@example.com</customer_email>
+    <customer_name>Customer 20</customer_name>
+    <subject>I cannot log in to my account #21</subject>
+    <description>I can't access my account since the password reset email never arrived. Please help.</description>
+    <tags><tag>login</tag></tags>
+    <metadata><source>web_form</source><browser>Chrome</browser><device_type>tablet</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1021</customer_id>
+    <customer_email>customer21@example.com</customer_email>
+    <customer_name>Customer 21</customer_name>
+    <subject>Two-factor code not accepted #22</subject>
+    <description>My 2FA code is rejected every time I try to sign in to the dashboard.</description>
+    <tags><tag>2fa</tag></tags>
+    <metadata><source>email</source><browser>Firefox</browser><device_type>desktop</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1022</customer_id>
+    <customer_email>customer22@example.com</customer_email>
+    <customer_name>Customer 22</customer_name>
+    <subject>App crashes on startup #23</subject>
+    <description>The application crashes with an error right after the splash screen. Critical for our team.</description>
+    <tags><tag>crash</tag></tags>
+    <metadata><source>api</source><browser>Safari</browser><device_type>mobile</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1023</customer_id>
+    <customer_email>customer23@example.com</customer_email>
+    <customer_name>Customer 23</customer_name>
+    <subject>Refund for duplicate charge #24</subject>
+    <description>I was charged twice on my credit card for the March invoice and need a refund.</description>
+    <tags><tag>billing</tag></tags>
+    <metadata><source>chat</source><browser>Edge</browser><device_type>tablet</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1024</customer_id>
+    <customer_email>customer24@example.com</customer_email>
+    <customer_name>Customer 24</customer_name>
+    <subject>Please add dark mode #25</subject>
+    <description>A suggestion: it would be nice to have a dark mode. Minor but my team would love this feature.</description>
+    <tags><tag>feature</tag></tags>
+    <metadata><source>phone</source><browser>Chrome</browser><device_type>desktop</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1025</customer_id>
+    <customer_email>customer25@example.com</customer_email>
+    <customer_name>Customer 25</customer_name>
+    <subject>Export button does nothing #26</subject>
+    <description>Steps to reproduce: 1. open reports 2. click export. Expected a file, actual result is nothing.</description>
+    <tags><tag>bug</tag></tags>
+    <metadata><source>web_form</source><browser>Firefox</browser><device_type>mobile</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1026</customer_id>
+    <customer_email>customer26@example.com</customer_email>
+    <customer_name>Customer 26</customer_name>
+    <subject>Production down since noon #27</subject>
+    <description>Our production environment is down and this is blocking all customers. Security team notified.</description>
+    <tags><tag>outage</tag></tags>
+    <metadata><source>email</source><browser>Safari</browser><device_type>tablet</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1027</customer_id>
+    <customer_email>customer27@example.com</customer_email>
+    <customer_name>Customer 27</customer_name>
+    <subject>Cosmetic misalignment in footer #28</subject>
+    <description>The footer icons are slightly misaligned. Cosmetic only, no rush at all.</description>
+    <tags><tag>ui</tag></tags>
+    <metadata><source>api</source><browser>Edge</browser><device_type>desktop</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1028</customer_id>
+    <customer_email>customer28@example.com</customer_email>
+    <customer_name>Customer 28</customer_name>
+    <subject>Question about my plan #29</subject>
+    <description>I would like to know what the next steps are for upgrading my current subscription plan.</description>
+    <tags><tag>plan</tag></tags>
+    <metadata><source>chat</source><browser>Chrome</browser><device_type>mobile</device_type></metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1029</customer_id>
+    <customer_email>customer29@example.com</customer_email>
+    <customer_name>Customer 29</customer_name>
+    <subject>Important: report timeout #30</subject>
+    <description>The monthly report fails with a timeout error. Important and needed asap for the board meeting.</description>
+    <tags><tag>report</tag></tags>
+    <metadata><source>phone</source><browser>Firefox</browser><device_type>tablet</device_type></metadata>
+  </ticket>
+</tickets>

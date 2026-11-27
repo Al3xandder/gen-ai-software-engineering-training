@@ -1,0 +1,3 @@
+customer_id,customer_email,customer_name,subject,description
+C1,not-an-email,Bob,Hello,short
+C2,ok@example.com,Amy,Valid subject,This description is long enough
