@@ -1,50 +1,53 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+# KYC API Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Contract-First (NON-NEGOTIABLE)
+The OpenAPI 3.1 specification is the single source of truth for every endpoint, schema, status code, and error shape. Contract changes MUST be made in the spec first; implementation MUST conform to it. Schemathesis contract tests MUST pass in CI before any change is merged.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Typed Python Stack
+The service MUST use Python 3.12+, FastAPI, and Pydantic for all input and output validation. Code MUST follow PEP 8 and be enforced by a linter and formatter in CI. Unvalidated data MUST NOT cross an API boundary.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Exact Decimal Arithmetic
+All monetary amounts, risk-score thresholds, and limits MUST use `decimal.Decimal` and be serialized as strings or exact decimals. `float` MUST NOT be used for these values. Rounding rules MUST be explicit and tested at boundary values.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Secure by Default
+Every endpoint MUST require a valid, expiring JWT and enforce role-based authorization. Access is denied unless a role is explicitly granted. Secrets MUST come from configuration, never from source code.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Immutable Audit Trail
+Every data access, change, verification decision, screening run, and denied attempt MUST produce an append-only audit entry recording actor, action, target, time, and outcome. Audit entries MUST NOT be modified or deleted through the API.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+### VI. Privacy by Design (GDPR/CCPA)
+PII MUST be masked in responses according to caller role and MUST NOT appear in logs, audit payloads, or error messages. The system MUST support data-subject access and erasure or anonymization, honoring legally required retention periods, with retention rules documented.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+### VII. Test-First
+Integration tests and contract tests MUST be written before or alongside implementation and MUST fail before the feature is built. A feature is not done until its acceptance scenarios from the spec are covered by passing automated tests.
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+### VIII. Replaceable External Providers
+OCR, document authenticity, sanctions (OFAC, EU, UN), and PEP checks MUST sit behind defined interfaces. Mock implementations are used in this version; swapping in real providers MUST NOT require changes to business logic or the API contract.
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+### IX. Consistent, Non-Leaking Errors
+All failures MUST return one documented error format with stable codes. Errors MUST NOT expose stack traces, internal identifiers, or PII, and unauthorized and not-found responses MUST NOT reveal whether protected records exist.
+
+### X. Simplicity and Documented Decisions
+Choose the simplest design that satisfies the spec. Any added complexity or deviation from this constitution MUST be justified in writing in the plan. Significant decisions MUST be recorded alongside the feature's design documents.
+
+## Compliance and Technical Constraints
+
+- Compliance data (sanctions lists, PEP lists) MUST carry a version or timestamp so screening results are reproducible.
+- Verification decisions MUST be explainable: each outcome lists its reasons.
+- API documentation MUST be generated from or validated against the OpenAPI spec.
+- Dependencies MUST be pinned and reviewed; known-vulnerable packages MUST NOT ship.
+
+## Development Workflow and Quality Gates
+
+- Every change goes through review, and reviewers MUST verify compliance with this constitution.
+- CI gates: lint and format, type checks, unit and integration tests, Schemathesis contract tests.
+- Feature work follows the Spec Kit flow: specify, plan, tasks, implement, each stored under `specs/`.
+- A change touching authentication, authorization, audit, or PII handling requires a dedicated security review.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution supersedes other project practices. Amendments require a written proposal, reviewer approval, and a migration plan for affected code or specs. Versioning follows semantic versioning: MAJOR for removed or redefined principles, MINOR for added or materially expanded principles, PATCH for clarifications. Compliance is checked in every pull request and reviewed at each feature plan.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2026-11-30 | **Last Amended**: 2026-11-30
