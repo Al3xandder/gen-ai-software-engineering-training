@@ -1,0 +1,302 @@
+[
+  {
+    "customer_id": "CUST-1000",
+    "customer_email": "customer0@example.com",
+    "customer_name": "Customer 0",
+    "subject": "I cannot log in to my account #1",
+    "description": "I can't access my account since the password reset email never arrived. Please help.",
+    "tags": [
+      "login"
+    ],
+    "metadata": {
+      "source": "web_form",
+      "browser": "Chrome",
+      "device_type": "desktop"
+    }
+  },
+  {
+    "customer_id": "CUST-1001",
+    "customer_email": "customer1@example.com",
+    "customer_name": "Customer 1",
+    "subject": "Two-factor code not accepted #2",
+    "description": "My 2FA code is rejected every time I try to sign in to the dashboard.",
+    "tags": [
+      "2fa"
+    ],
+    "metadata": {
+      "source": "email",
+      "browser": "Firefox",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "CUST-1002",
+    "customer_email": "customer2@example.com",
+    "customer_name": "Customer 2",
+    "subject": "App crashes on startup #3",
+    "description": "The application crashes with an error right after the splash screen. Critical for our team.",
+    "tags": [
+      "crash"
+    ],
+    "metadata": {
+      "source": "api",
+      "browser": "Safari",
+      "device_type": "tablet"
+    }
+  },
+  {
+    "customer_id": "CUST-1003",
+    "customer_email": "customer3@example.com",
+    "customer_name": "Customer 3",
+    "subject": "Refund for duplicate charge #4",
+    "description": "I was charged twice on my credit card for the March invoice and need a refund.",
+    "tags": [
+      "billing"
+    ],
+    "metadata": {
+      "source": "chat",
+      "browser": "Edge",
+      "device_type": "desktop"
+    }
+  },
+  {
+    "customer_id": "CUST-1004",
+    "customer_email": "customer4@example.com",
+    "customer_name": "Customer 4",
+    "subject": "Please add dark mode #5",
+    "description": "A suggestion: it would be nice to have a dark mode. Minor but my team would love this feature.",
+    "tags": [
+      "feature"
+    ],
+    "metadata": {
+      "source": "phone",
+      "browser": "Chrome",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "CUST-1005",
+    "customer_email": "customer5@example.com",
+    "customer_name": "Customer 5",
+    "subject": "Export button does nothing #6",
+    "description": "Steps to reproduce: 1. open reports 2. click export. Expected a file, actual result is nothing.",
+    "tags": [
+      "bug"
+    ],
+    "metadata": {
+      "source": "web_form",
+      "browser": "Firefox",
+      "device_type": "tablet"
+    }
+  },
+  {
+    "customer_id": "CUST-1006",
+    "customer_email": "customer6@example.com",
+    "customer_name": "Customer 6",
+    "subject": "Production down since noon #7",
+    "description": "Our production environment is down and this is blocking all customers. Security team notified.",
+    "tags": [
+      "outage"
+    ],
+    "metadata": {
+      "source": "email",
+      "browser": "Safari",
+      "device_type": "desktop"
+    }
+  },
+  {
+    "customer_id": "CUST-1007",
+    "customer_email": "customer7@example.com",
+    "customer_name": "Customer 7",
+    "subject": "Cosmetic misalignment in footer #8",
+    "description": "The footer icons are slightly misaligned. Cosmetic only, no rush at all.",
+    "tags": [
+      "ui"
+    ],
+    "metadata": {
+      "source": "api",
+      "browser": "Edge",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "CUST-1008",
+    "customer_email": "customer8@example.com",
+    "customer_name": "Customer 8",
+    "subject": "Question about my plan #9",
+    "description": "I would like to know what the next steps are for upgrading my current subscription plan.",
+    "tags": [
+      "plan"
+    ],
+    "metadata": {
+      "source": "chat",
+      "browser": "Chrome",
+      "device_type": "tablet"
+    }
+  },
+  {
+    "customer_id": "CUST-1009",
+    "customer_email": "customer9@example.com",
+    "customer_name": "Customer 9",
+    "subject": "Important: report timeout #10",
+    "description": "The monthly report fails with a timeout error. Important and needed asap for the board meeting.",
+    "tags": [
+      "report"
+    ],
+    "metadata": {
+      "source": "phone",
+      "browser": "Firefox",
+      "device_type": "desktop"
+    }
+  },
+  {
+    "customer_id": "CUST-1010",
+    "customer_email": "customer10@example.com",
+    "customer_name": "Customer 10",
+    "subject": "I cannot log in to my account #11",
+    "description": "I can't access my account since the password reset email never arrived. Please help.",
+    "tags": [
+      "login"
+    ],
+    "metadata": {
+      "source": "web_form",
+      "browser": "Safari",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "CUST-1011",
+    "customer_email": "customer11@example.com",
+    "customer_name": "Customer 11",
+    "subject": "Two-factor code not accepted #12",
+    "description": "My 2FA code is rejected every time I try to sign in to the dashboard.",
+    "tags": [
+      "2fa"
+    ],
+    "metadata": {
+      "source": "email",
+      "browser": "Edge",
+      "device_type": "tablet"
+    }
+  },
+  {
+    "customer_id": "CUST-1012",
+    "customer_email": "customer12@example.com",
+    "customer_name": "Customer 12",
+    "subject": "App crashes on startup #13",
+    "description": "The application crashes with an error right after the splash screen. Critical for our team.",
+    "tags": [
+      "crash"
+    ],
+    "metadata": {
+      "source": "api",
+      "browser": "Chrome",
+      "device_type": "desktop"
+    }
+  },
+  {
+    "customer_id": "CUST-1013",
+    "customer_email": "customer13@example.com",
+    "customer_name": "Customer 13",
+    "subject": "Refund for duplicate charge #14",
+    "description": "I was charged twice on my credit card for the March invoice and need a refund.",
+    "tags": [
+      "billing"
+    ],
+    "metadata": {
+      "source": "chat",
+      "browser": "Firefox",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "CUST-1014",
+    "customer_email": "customer14@example.com",
+    "customer_name": "Customer 14",
+    "subject": "Please add dark mode #15",
+    "description": "A suggestion: it would be nice to have a dark mode. Minor but my team would love this feature.",
+    "tags": [
+      "feature"
+    ],
+    "metadata": {
+      "source": "phone",
+      "browser": "Safari",
+      "device_type": "tablet"
+    }
+  },
+  {
+    "customer_id": "CUST-1015",
+    "customer_email": "customer15@example.com",
+    "customer_name": "Customer 15",
+    "subject": "Export button does nothing #16",
+    "description": "Steps to reproduce: 1. open reports 2. click export. Expected a file, actual result is nothing.",
+    "tags": [
+      "bug"
+    ],
+    "metadata": {
+      "source": "web_form",
+      "browser": "Edge",
+      "device_type": "desktop"
+    }
+  },
+  {
+    "customer_id": "CUST-1016",
+    "customer_email": "customer16@example.com",
+    "customer_name": "Customer 16",
+    "subject": "Production down since noon #17",
+    "description": "Our production environment is down and this is blocking all customers. Security team notified.",
+    "tags": [
+      "outage"
+    ],
+    "metadata": {
+      "source": "email",
+      "browser": "Chrome",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "CUST-1017",
+    "customer_email": "customer17@example.com",
+    "customer_name": "Customer 17",
+    "subject": "Cosmetic misalignment in footer #18",
+    "description": "The footer icons are slightly misaligned. Cosmetic only, no rush at all.",
+    "tags": [
+      "ui"
+    ],
+    "metadata": {
+      "source": "api",
+      "browser": "Firefox",
+      "device_type": "tablet"
+    }
+  },
+  {
+    "customer_id": "CUST-1018",
+    "customer_email": "customer18@example.com",
+    "customer_name": "Customer 18",
+    "subject": "Question about my plan #19",
+    "description": "I would like to know what the next steps are for upgrading my current subscription plan.",
+    "tags": [
+      "plan"
+    ],
+    "metadata": {
+      "source": "chat",
+      "browser": "Safari",
+      "device_type": "desktop"
+    }
+  },
+  {
+    "customer_id": "CUST-1019",
+    "customer_email": "customer19@example.com",
+    "customer_name": "Customer 19",
+    "subject": "Important: report timeout #20",
+    "description": "The monthly report fails with a timeout error. Important and needed asap for the board meeting.",
+    "tags": [
+      "report"
+    ],
+    "metadata": {
+      "source": "phone",
+      "browser": "Edge",
+      "device_type": "mobile"
+    }
+  }
+]

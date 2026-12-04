@@ -1,0 +1,5 @@
+[
+  {"toAccount":"ACC-12345","amount":500,"currency":"USD","type":"deposit"},
+  {"fromAccount":"ACC-12345","toAccount":"ACC-67890","amount":100.5,"currency":"USD","type":"transfer"},
+  {"fromAccount":"ACC-67890","amount":20,"currency":"USD","type":"withdrawal"}
+]
