@@ -1,5 +1,6 @@
 # 🎧 Homework 2: Intelligent Customer Support System
 
+> **Student Name**: Alex Derkach
 > **AI Tools Used**: Claude Code (claude-mem memory plugin)
 
 Support-ticket management system: REST API (Node.js/Express) with CSV/JSON/XML bulk import, keyword-based auto-classification, and a plain HTML/JS agent front-end.
