@@ -1,6 +1,6 @@
 # 🏦 Homework 1: Banking Transactions API
 
-> **Student Name**: Alexander
+> **Student Name**: Alex Derkach
 > **Date Submitted**: 2026-11-26
 > **AI Tools Used**: Claude Code
 
