@@ -1,0 +1,58 @@
+[project]
+name = "kyc-api"
+version = "1.0.0"
+description = "Banking-grade Know Your Customer API (contract-first, FastAPI)."
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi==0.168.1",
+    "starlette==1.10.0",
+    "pydantic==2.14.4",
+    "PyJWT==2.15.1",
+    "PyYAML==6.0.5",
+    "python-multipart==0.0.34",
+    "uvicorn==0.58.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==9.2.0",
+    "httpx==0.29.0",
+    "schemathesis==4.36.2",
+    "hypothesis==6.177.0",
+    "ruff==0.17.7",
+    "mypy==2.5.0",
+    "types-PyYAML",
+]
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+kyc_api = ["providers/data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "N", "UP", "B", "S", "BLE", "C4", "SIM", "RUF"]
+ignore = ["B008"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101", "S105", "S106"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+mypy_path = "src"
+plugins = ["pydantic.mypy"]
